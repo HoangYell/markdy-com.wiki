@@ -60,3 +60,4 @@ beat miss "2. Cache Miss Fallback & Async Warm":
   Shortener <- Postgres "Row Found"
   Shortener ~> Redis "SETEX slug:url (Warm Cache)"
   glow Postgres color=#38bdf8 & glow Redis color=#22c55e
+```
